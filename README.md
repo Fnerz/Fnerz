@@ -11,7 +11,7 @@ My main interests are low-level programming, emulation, machine learning, and un
 
 ### Tools & Skills
 - Languages: C++, Python
-- Environment: Linux
+- Environment: Linux and Windows
 - Concepts: OOP, basic computer architecture
 
 ### Currently learning
